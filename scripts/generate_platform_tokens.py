@@ -183,8 +183,13 @@ def generate_lua(shared: list[tuple[str, str]], themes: dict[str, dict]) -> str:
     for theme_name, theme in themes.items():
         lines.append("")
         lines.append(f"DeslopTokens.{pascal(theme_name)} = {{")
+        lines.append("\tColor = {")
         for path, value in flatten(theme["color"]):
-            lines.append(f"\t{pascal('color.' + path)} = {q(value)},")
+            key = path.split(".")[-1]
+            parts = key.replace("-", "_").split("_")
+            lua_key = parts[0] + "".join(part[:1].upper() + part[1:] for part in parts[1:])
+            lines.append(f"\t\t{lua_key} = {q(value)},")
+        lines.append("\t},")
         lines.append(f"\tShadowRaised = {q(theme['shadow']['raised'])},")
         lines.append("}")
     lines.append("")
