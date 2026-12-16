@@ -17,6 +17,12 @@ permissions:
 jobs:
   update-index:
     runs-on: ubuntu-latest
+    # Skip push-triggered runs caused by this workflow's own catalog commit,
+    # so regeneration cannot trigger itself in a loop. Manual and scheduled
+    # runs always execute.
+    if: >-
+      github.event_name != 'push' ||
+      !startsWith(github.event.head_commit.message, 'chore(library): refresh generated index')
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
