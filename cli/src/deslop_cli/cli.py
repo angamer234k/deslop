@@ -128,7 +128,7 @@ def command_audit(args: argparse.Namespace) -> int:
         print("This is not a visual-design or accessibility certification.")
         return 0
 
-    conflicts = sorted(source for source in detected if source != authority and source not in allowed)
+    conflicts = sorted(source for source in detected if source != authority and source not in allowed) if authority else (sorted(detected) if len(detected) > 1 else [])
     for source in sorted(detected):
         files = ", ".join(sorted(set(detected[source]))[:3])
         extra = len(set(detected[source])) - 3
