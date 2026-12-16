@@ -1,0 +1,97 @@
+{
+  "$version": "0.1.0",
+  "$description": "Machine-readable distillation of guidelines/ for agents and tooling. The prose files remain authoritative; if this file and the prose disagree, the prose wins and this file should be fixed. Values mirror the guideline docs as of their current version.",
+  "principle": "Slop is the absence of decisions: make a deliberate choice for every dimension a template would decide, and vary deliberately across projects. User requirements and real brand systems override every rule here.",
+  "topics": {
+    "principles": {
+      "reference": "guidelines/principles.md",
+      "rules": [
+        { "id": "principle.deliberate", "type": "always", "text": "Decide every default: palette, font, spacing, structure, voice, motion." },
+        { "id": "principle.recognizability", "type": "avoid", "text": "Avoid clusters of AI-default choices appearing together unconsidered." },
+        { "id": "principle.context-fit", "type": "always", "text": "Style must fit the product's audience and domain, not the cross-project median." },
+        { "id": "principle.constraints", "type": "prefer", "text": "Few, strong, consistently-held constraints beat tasteful variety." },
+        { "id": "principle.craft-first", "type": "prefer", "text": "Alignment, type scale, spacing consistency, contrast, responsiveness before decoration." }
+      ]
+    },
+    "color": {
+      "reference": "guidelines/color.md",
+      "rules": [
+        { "id": "color.single-accent", "type": "prefer", "text": "One accent hue with a stated reason; no gradient families as default." },
+        { "id": "color.role-count", "type": "prefer", "text": "Roughly six core roles (bg, surface, text, muted, accent, on-accent) plus functional semantics; adding a seventh mid-page is a smell." },
+        { "id": "color.tinted-neutrals", "type": "prefer", "text": "Neutrals tinted with the accent hue at low saturation (5-15%), one hue across all neutrals." },
+        { "id": "color.gradient-restraint", "type": "avoid", "text": "One gradient at most, used with restraint; never hero + button + text at once." },
+        { "id": "color.dark-mode-not-default", "type": "avoid", "text": "Dark mode is a choice based on product and audience, not a premium default." },
+        { "id": "color.functional-semantics", "type": "always", "text": "Success/warning/error colors only where they mean something." }
+      ]
+    },
+    "typography": {
+      "reference": "guidelines/typography.md",
+      "rules": [
+        { "id": "type.context-fit", "type": "prefer", "text": "Font fits context; two families max with clear roles and honest fallback stacks." },
+        { "id": "type.real-scale", "type": "always", "text": "Committed type scale; headings differ in weight and spacing, not size alone." },
+        { "id": "type.line-length", "type": "always", "text": "Body text 45-75 characters per line." },
+        { "id": "type.leading-by-role", "type": "prefer", "text": "Tight leading for display, roomier for body; no single global line-height." },
+        { "id": "type.details", "type": "prefer", "text": "Tabular numerals in tables, proper quotes and dashes, deliberate letter-spacing by role." }
+      ]
+    },
+    "layout": {
+      "reference": "guidelines/layout.md",
+      "rules": [
+        { "id": "layout.content-first", "type": "always", "text": "Structure from the page's actual content and priority, not a template skeleton." },
+        { "id": "layout.no-uniform-grids", "type": "avoid", "text": "Uniform equal card grids differentiated, varied, or replaced." },
+        { "id": "layout.one-depth-model", "type": "always", "text": "One depth model (borders, shadows, or both with a rule); one coherent radius decision." },
+        { "id": "layout.responsive", "type": "always", "text": "Works at mobile width; nav works; nothing overflows." },
+        { "id": "layout.states", "type": "always", "text": "Empty, loading, and error states exist when content is dynamic." }
+      ]
+    },
+    "copy": {
+      "reference": "guidelines/copy.md",
+      "rules": [
+        { "id": "copy.specifics", "type": "prefer", "text": "Specifics over intensifiers; cut 'seamlessly', 'blazing fast', 'powerful', 'robust'." },
+        { "id": "copy.headings", "type": "always", "text": "Headings name their content; 'Features' and 'Why Choose Us' are placeholders." },
+        { "id": "copy.rhythm", "type": "prefer", "text": "Varied sentence length; one voice; punctuation spent, not sprayed." },
+        { "id": "copy.no-emoji-bullets", "type": "avoid", "text": "No emoji bullets or emoji feature headers by default." },
+        { "id": "copy.substantiate", "type": "always", "text": "Claims are evidenced or cut; no empty testimonials." },
+        { "id": "copy.ui-copy", "type": "always", "text": "Buttons say what they do; empty states say what to do next; sentence case by default." }
+      ]
+    },
+    "motion": {
+      "reference": "guidelines/motion.md",
+      "rules": [
+        { "id": "motion.job-required", "type": "always", "text": "Every animation communicates something; no job, no animation." },
+        { "id": "motion.short", "type": "prefer", "text": "UI transitions 150-250ms; animate transform and opacity only; deliberate easing." },
+        { "id": "motion.reduced", "type": "always", "text": "prefers-reduced-motion honored for every animation." },
+        { "id": "motion.no-default-garnish", "type": "avoid", "text": "No hover-scale-everything, no infinite background loops, no scroll-jacking." }
+      ]
+    }
+  },
+  "palette_lightness_zones": {
+    "light_theme": {
+      "background": [0.96, 0.98],
+      "body_text": [0.10, 0.25],
+      "muted_text": [0.35, 0.50],
+      "accent": [0.30, 0.50]
+    },
+    "dark_theme": {
+      "background": [0.05, 0.15],
+      "text": [0.90, 1.0],
+      "muted_text": [0.60, 0.70],
+      "accent_note": "often 10-20 points lighter than the light-theme accent"
+    }
+  },
+  "contrast_minimums": {
+    "standard": "WCAG 2.x",
+    "body_text": 4.5,
+    "muted_text": 4.5,
+    "text_on_accent": 4.5,
+    "large_text": 3.0,
+    "accent_elements": 3.0
+  },
+  "tokens": {
+    "compact_css": "tokens/deslop-tokens.compact.css",
+    "annotated_css": "tokens/deslop-tokens.css",
+    "json": "tokens/deslop-tokens.json",
+    "note": "Starting point: keep the role structure, adjust values per project. See tokens/README.md."
+  },
+  "compact_guidelines": "guidelines/compact.md"
+}

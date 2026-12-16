@@ -17,6 +17,7 @@ A set of **guidelines, not rules**. Each one names a common default, why that de
 ## Reading order
 
 - [`guidelines/compact.md`](guidelines/compact.md) — tight on context? Read this instead of the individual files.
+- [`guidelines/rules.json`](guidelines/rules.json) — machine-readable distillation for programmatic consumption (linters, codegen, rule checks); prose files remain authoritative.
 - [`guidelines/principles.md`](guidelines/principles.md) — always; the rest follows from these
 - [`guidelines/color.md`](guidelines/color.md), [`guidelines/typography.md`](guidelines/typography.md), [`guidelines/layout.md`](guidelines/layout.md) — any UI work
 - [`guidelines/copy.md`](guidelines/copy.md) — any prose: headings, body, empty states, button labels

@@ -16,4 +16,6 @@ Terse version of `guidelines/` for agents on tight context budgets. Same content
 
 **Tokens.** Start from [../tokens/deslop-tokens.compact.css](../tokens/deslop-tokens.compact.css) (minified) or [../tokens/deslop-tokens.json](../tokens/deslop-tokens.json); keep role structure, adjust values (accent, neutral tint, fonts, depth model) per project. [../tokens/README.md](../tokens/README.md)
 
+**Machine-readable.** Tooling and rule-checking agents: [rules.json](rules.json) distills these guidelines (rule list, lightness zones, contrast minimums); prose files remain authoritative.
+
 **Self-check:** could this page swap with another AI page unnoticed? Any undecidable "why is this so?" → revisit. Full version: [checklist.md](checklist.md)

@@ -23,6 +23,7 @@ If you're a human reviewing AI output, start with [guidelines/checklist.md](guid
 - `guidelines/motion.md` — animation, transitions, hover states
 - `guidelines/checklist.md` — quick pass for reviewing generated output
 - `guidelines/compact.md` — terse one-page version of the guidelines, for agents on tight context budgets
+- `guidelines/rules.json` — machine-readable distillation of the guidelines for tooling
 - [`tokens/`](tokens/) — a starting-point design token set (CSS + JSON) encoding these guidelines as concrete values
 
 ## Status
