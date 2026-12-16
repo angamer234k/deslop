@@ -78,3 +78,48 @@
     --duration-slow: 0ms;
   }
 }
+
+/*
+ * Dark theme: same roles, re-derived values (not inverted) per color.md
+ * dark zones — bg 5–15% lightness, text 90%+, muted 60–70%, accent
+ * lightened so it stays vivid. Opt in per page with data-theme="dark";
+ * system preference decides otherwise, unless data-theme="light" is set.
+ * One visual authority: never mix values from both themes in one surface.
+ */
+[data-theme="dark"] {
+  --color-bg: #151a16;
+  --color-surface: #1c221d;
+  --color-surface-raised: #252c26;
+  --color-text: #e6ebe7;
+  --color-muted: #a2b0a5;
+  --color-accent: #6fb97f;
+  --color-accent-hover: #85c794;
+  --color-on-accent: #13271a;
+  --color-success: #6fb97f;
+  --color-warning: #d9a84e;
+  --color-danger: #e08181;
+  --color-border: #303831;
+  --color-border-strong: #454f47;
+  --color-focus: #6fb97f;
+  --shadow-raised: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #151a16;
+    --color-surface: #1c221d;
+    --color-surface-raised: #252c26;
+    --color-text: #e6ebe7;
+    --color-muted: #a2b0a5;
+    --color-accent: #6fb97f;
+    --color-accent-hover: #85c794;
+    --color-on-accent: #13271a;
+    --color-success: #6fb97f;
+    --color-warning: #d9a84e;
+    --color-danger: #e08181;
+    --color-border: #303831;
+    --color-border-strong: #454f47;
+    --color-focus: #6fb97f;
+    --shadow-raised: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.4);
+  }
+}

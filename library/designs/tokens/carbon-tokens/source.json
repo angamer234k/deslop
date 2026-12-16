@@ -1,0 +1,13 @@
+{
+  "name": "Carbon Design Tokens",
+  "kind": "tokens",
+  "source_url": "https://carbondesignsystem.com/guidelines/tokens/overview/",
+  "repository_url": "https://github.com/carbon-design-system/carbon",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/carbon-design-system/carbon/blob/main/LICENSE",
+  "attribution": "Copyright 2015 IBM Corp. Apache License 2.0; preserve NOTICE and license text when redistributing.",
+  "redistribution": "not-included",
+  "status": "reviewed",
+  "retrieved": "2026-12-16",
+  "notes": "IBM Carbon's token system (in packages/themes and packages/styles within the monorepo): semantic color, type, spacing, and layer tokens across white/g10/g90/g100 themes. Reviewed via the repository LICENSE (Apache-2.0, IBM). No files copied; reference only."
+}

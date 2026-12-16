@@ -1,0 +1,13 @@
+{
+  "name": "Radix Colors",
+  "kind": "tokens",
+  "source_url": "https://www.radix-ui.com/colors",
+  "repository_url": "https://github.com/radix-ui/colors",
+  "license": "MIT",
+  "license_url": "https://github.com/radix-ui/colors/blob/main/LICENSE",
+  "attribution": "Copyright (c) 2022-present WorkOS. MIT license; keep the copyright and license notice when redistributing.",
+  "redistribution": "not-included",
+  "status": "reviewed",
+  "retrieved": "2026-12-16",
+  "notes": "12-step perceptually scaled color palettes (30+ hues) with light/dark variants and automatic translucent step pairs for surfaces. Reviewed via the repository LICENSE (MIT, WorkOS). No files copied; reference only."
+}

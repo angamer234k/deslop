@@ -33,4 +33,4 @@ DeSlop is practical design guidance, a curated reference library, and future too
 
 ## Status
 
-Early-stage scaffold. The guidelines, compact cheat sheet, palette derivation workflow, design tokens, and machine-readable rules are in place. No third-party tokens or assets are bundled yet.
+Early-stage scaffold. The guidelines, compact cheat sheet, palette derivation workflow, design tokens (light/dark, with generated platform adapters), and machine-readable rules are in place. The library holds reviewed reference entries for external token collections; no third-party files are bundled.

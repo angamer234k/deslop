@@ -1,0 +1,13 @@
+{
+  "name": "Primer Primitives",
+  "kind": "tokens",
+  "source_url": "https://github.com/primer/primitives",
+  "repository_url": "https://github.com/primer/primitives",
+  "license": "MIT",
+  "license_url": "https://github.com/primer/primitives/blob/main/LICENSE",
+  "attribution": "Copyright (c) GitHub, Inc. MIT license; keep the copyright and license notice when redistributing.",
+  "redistribution": "not-included",
+  "status": "reviewed",
+  "retrieved": "2026-12-16",
+  "notes": "GitHub Primer's token primitives (color, spacing, typography, motion, border, shadow, breakpoints) as JSON/Tokens Studio sources with CSS and JS builds, including functional color modes (light/dark/dimmed, colorblind-safe). License reviewed via the package metadata (MIT, GitHub, Inc.). No files copied; reference only."
+}
