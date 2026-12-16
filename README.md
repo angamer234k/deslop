@@ -49,6 +49,10 @@ What the agent will do: read the entry-point guidance, apply the anti-slop defau
 - tools/ — future scanners, validators, and generators.
 - scripts/ — repository maintenance.
 
+## CLI
+
+A small Python CLI is available in [`cli/`](cli/README.md). Install it with `python -m pip install -e ./cli`, then use `deslop init`, `deslop audit`, or `deslop tokens generate`. The audit is a heuristic source-marker check, not a visual-design certification.
+
 ## Status
 
 Early-stage scaffold. The guidelines, compact cheat sheet, palette derivation workflow, design tokens (light/dark, with generated platform adapters), and machine-readable rules are in place. The library holds reviewed reference entries for external token collections; no third-party files are bundled.
