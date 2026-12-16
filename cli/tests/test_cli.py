@@ -54,6 +54,27 @@ class CliTests(unittest.TestCase):
             args = type("Args", (), {"project_dir": temp})()
             self.assertEqual(command_audit(args), 0)
 
+    def test_audit_requires_authority_when_it_finds_one_system(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            config_dir = root / ".deslop"
+            config_dir.mkdir()
+            (config_dir / "config.json").write_text(
+                json.dumps({"version": 1, "primary_authority": None, "allowed_sources": []}),
+                encoding="utf-8",
+            )
+            (root / "styles.css").write_text("--md-sys-color-primary: red;", encoding="utf-8")
+            args = type("Args", (), {"project_dir": temp})()
+            self.assertEqual(command_audit(args), 1)
+
+    def test_scanner_skips_dependency_directories(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            dependency = root / "node_modules" / "example"
+            dependency.mkdir(parents=True)
+            (dependency / "vendor.css").write_text("--cds-text-primary: black;", encoding="utf-8")
+            self.assertEqual(detect_sources(root), {})
+
     def test_missing_config_is_an_error(self):
         with tempfile.TemporaryDirectory() as temp:
             _, error = load_config(Path(temp))
