@@ -19,11 +19,18 @@ DeSlop is practical design guidance, a curated reference library, and future too
 5. Guidelines never override explicit user requirements.
 
 ## Repository map
-- guidelines/ — shared design principles and quality guidance.
+- guidelines/ — shared design principles and quality guidance:
+  - `principles.md`, `color.md`, `typography.md`, `layout.md`, `copy.md`, `motion.md`, `checklist.md` — the core guidelines
+  - `design-integrity.md` — one primary visual authority per project
+  - `compact.md` — terse one-page version, for agents on tight context budgets
+  - `rules.json` — machine-readable distillation of the guidelines for tooling
 - library/designs/systems/ — design-system references.
 - library/designs/tokens/ — standalone token collections.
+- tokens/ — DeSlop's starting-point token set (annotated CSS, minified CSS, JSON), encoding the guidelines as concrete values.
 - platforms/ — language and framework guidance.
 - tools/ — future scanners, validators, and generators.
 - scripts/ — repository maintenance.
 
-Early-stage scaffold. No third-party tokens or assets are bundled yet.
+## Status
+
+Early-stage scaffold. The guidelines, compact cheat sheet, palette derivation workflow, design tokens, and machine-readable rules are in place. No third-party tokens or assets are bundled yet.
