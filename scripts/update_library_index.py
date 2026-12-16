@@ -37,7 +37,7 @@ def load_entries() -> list[dict[str, str]]:
                 "license": str(data["license"]),
                 "attribution": str(data["attribution"]),
                 "status": str(data["status"]),
-                "notes": str(data.get("notes", "")).replace("\\n", " ").strip(),
+                "notes": str(data.get("notes", "")).replace("\n", " ").strip(),
             })
     return sorted(entries, key=lambda item: (item["kind"], item["name"].casefold()))
 
@@ -73,7 +73,7 @@ def main() -> None:
                 if entry["notes"]:
                     lines.append(f"- Notes: {entry['notes']}")
                 lines.append("")
-    OUTPUT.write_text("\\n".join(lines).rstrip() + "\\n", encoding="utf-8")
+    OUTPUT.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
