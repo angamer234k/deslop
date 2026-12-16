@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -82,16 +83,17 @@ def load_config(project_dir: Path) -> tuple[dict | None, str | None]:
 
 
 def iter_source_files(root: Path):
-    for path in root.rglob("*"):
-        if not path.is_file() or path.suffix.lower() not in SOURCE_EXTENSIONS:
-            continue
-        if any(part in SKIP_DIRS for part in path.relative_to(root).parts):
-            continue
-        try:
-            if path.stat().st_size <= MAX_FILE_BYTES:
-                yield path
-        except OSError:
-            continue
+    for current, dirs, filenames in os.walk(root):
+        dirs[:] = [name for name in dirs if name not in SKIP_DIRS]
+        for filename in filenames:
+            path = Path(current) / filename
+            if path.suffix.lower() not in SOURCE_EXTENSIONS:
+                continue
+            try:
+                if path.stat().st_size <= MAX_FILE_BYTES:
+                    yield path
+            except OSError:
+                continue
 
 
 def detect_sources(root: Path) -> dict[str, list[str]]:
