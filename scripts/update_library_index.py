@@ -52,7 +52,7 @@ def main() -> None:
     ]
     if not entries:
         lines.extend([
-            "No design systems or token collections have been added yet. See the library guide before contributing.",
+            "No design systems or token collections have been added yet. See the [library guide](README.md) before contributing.",
             "",
         ])
     else:
