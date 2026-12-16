@@ -22,6 +22,7 @@ If you're a human reviewing AI output, start with [guidelines/checklist.md](guid
 - `guidelines/copy.md` — headings, body text, the tells in AI-written prose
 - `guidelines/motion.md` — animation, transitions, hover states
 - `guidelines/checklist.md` — quick pass for reviewing generated output
+- [`tokens/`](tokens/) — a starting-point design token set (CSS + JSON) encoding these guidelines as concrete values
 
 ## Status
 

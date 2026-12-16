@@ -22,6 +22,10 @@ A set of **guidelines, not rules**. Each one names a common default, why that de
 - [`guidelines/motion.md`](guidelines/motion.md) — any animation, transition, or hover state
 - [`guidelines/checklist.md`](guidelines/checklist.md) — quick self-review before you deliver
 
+## Tokens
+
+[`tokens/`](tokens/) holds a starting-point design token set (`tokens/deslop-tokens.css`, mirrored as JSON) that encodes these guidelines as concrete values. Use it as scaffolding: keep the role structure, adjust the values to the project. See [`tokens/README.md`](tokens/README.md).
+
 ## The one-line version
 
 Make a deliberate choice for everything a template would otherwise decide for you.
