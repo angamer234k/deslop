@@ -5,9 +5,10 @@ A starting-point token set that encodes the defaults from [`guidelines/`](../gui
 ## Files
 
 - [`deslop-tokens.css`](deslop-tokens.css) — CSS custom properties on `:root`, ready to `@import` or copy into a project. Includes a `prefers-reduced-motion` path.
+- [`deslop-tokens.compact.css`](deslop-tokens.compact.css) — the same tokens, minified, no comments. For agents and pipelines on tight context budgets: same variables, a fraction of the tokens spent reading them.
 - [`deslop-tokens.json`](deslop-tokens.json) — the same tokens as JSON, for programmatic consumption (codegen, linting, other languages).
 
-The two files mirror each other; if you change one, change both.
+The files mirror each other; if you change one, change all. A comparison check (`:root` vars vs JSON vs compact) is a cheap way to enforce that.
 
 ## Consuming
 

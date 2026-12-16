@@ -1,113 +1,76 @@
 /*
- * deslop design tokens
- *
- * A starting point, not a theme to ship unmodified. The values below are one
- * deliberate example: warm-tinted neutrals, a single green accent, a real type
- * scale, one depth model. Agents should keep the *role structure* and adjust
- * the values to the project at hand (see guidelines/principles.md).
- *
- * Roles, not raw colors: consume --color-text, --color-accent, etc. If a
- * design needs a seventh role, stop and reconsider (guidelines/color.md).
+ * deslop design tokens — starting point, not a theme to ship unmodified.
+ * Keep the role structure; adjust values per project (guidelines/principles.md).
+ * Consuming agents on tight context budgets: use deslop-tokens.compact.css.
  */
 
 :root {
-  /* ---- Color: surfaces and text ------------------------------------ */
-
-  /* Warm-tinted neutrals (hue matches the accent) instead of pure gray. */
+  /* color: 6 core roles + semantics (functional only). Warm neutrals tinted
+     toward the accent hue. Contrast pairs: guidelines/color.md. */
   --color-bg: #faf8f5;
   --color-surface: #ffffff;
   --color-surface-raised: #f1eee9;
   --color-text: #1f2921;
-  --color-muted: #5c6660; /* still readable on --color-bg; see color.md on contrast */
-
-  /* One accent, deliberately not purple (guidelines/color.md). */
+  --color-muted: #5c6660;
   --color-accent: #2f6b3f;
   --color-accent-hover: #285a36;
   --color-on-accent: #ffffff;
-
-  /* Semantic: functional only, never decorative. */
   --color-success: #2f6b3f;
   --color-warning: #9a6b1f;
   --color-danger: #a13333;
-
-  /* ---- Color: edges and focus --------------------------------------- */
-
   --color-border: #e3ded6;
   --color-border-strong: #c9c2b6;
   --color-focus: #2f6b3f;
 
-  /* ---- Typography ---------------------------------------------------- */
-
-  /* Two families, clear roles, with honest fallbacks (typography.md).
-     Swap for context: a serif for editorial, a mono accent for dev tools. */
+  /* type: two families, clear roles, honest fallbacks (typography.md). */
   --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --font-display: "Fraunces", Georgia, serif;
 
-  /* A hand-tuned scale (typography.md). Headings differ in weight and
-     spacing too, not size alone. */
-  --text-xs: 0.8125rem;   /* 13px  */
-  --text-sm: 0.875rem;    /* 14px  */
-  --text-base: 1rem;      /* 16px  */
-  --text-lg: 1.25rem;     /* 20px  */
-  --text-xl: 1.75rem;     /* 28px  */
-  --text-2xl: 2.5rem;     /* 40px  */
-  --text-3xl: 3.5rem;     /* 56px  */
-
-  /* Line-height by role: tight for display, roomy for body. */
+  /* scale + role-based leading/tracking */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+  --text-3xl: 3.5rem;
   --leading-tight: 1.1;
   --leading-snug: 1.3;
   --leading-body: 1.6;
-
-  /* Slightly tight tracking on display sizes (typography.md). */
   --tracking-tight: -0.02em;
   --tracking-normal: 0;
-  --tracking-wide: 0.06em; /* for small all-caps labels */
-
-  /* Measure: 45–75 characters of body text. */
+  --tracking-wide: 0.06em;
   --measure: 65ch;
 
-  /* ---- Spacing -------------------------------------------------------- */
+  /* spacing: one scale; vary rhythm between groups (layout.md). */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
 
-  /* One scale, used consistently; group related things, separate unrelated
-     ones by *varied* rhythm (layout.md). */
-  --space-1: 0.25rem;  /*  4px */
-  --space-2: 0.5rem;   /*  8px */
-  --space-3: 0.75rem;  /* 12px */
-  --space-4: 1rem;     /* 16px */
-  --space-5: 1.5rem;   /* 24px */
-  --space-6: 2rem;     /* 32px */
-  --space-7: 3rem;     /* 48px */
-  --space-8: 4rem;     /* 64px */
-  --space-9: 6rem;     /* 96px */
-
-  /* ---- Depth: one model ---------------------------------------------- */
-
-  /* This theme's model: borders first, one shadow step for genuinely
-     floating elements. Pick a model and hold it (layout.md). */
+  /* depth: borders first, one shadow step (layout.md). */
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
-
   --shadow-raised: 0 1px 2px rgb(31 41 33 / 0.08), 0 4px 12px rgb(31 41 33 / 0.08);
 
-  /* ---- Motion --------------------------------------------------------- */
-
-  /* Short, purposeful UI transitions (motion.md). */
+  /* motion: short and purposeful (motion.md). */
   --duration-fast: 150ms;
   --duration-base: 250ms;
-  --duration-slow: 400ms; /* reserved for larger entrances; use sparingly */
+  --duration-slow: 400ms;
+  --ease-entry: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
 
-  --ease-entry: cubic-bezier(0, 0, 0.2, 1);    /* ease-out for things arriving */
-  --ease-exit: cubic-bezier(0.4, 0, 1, 1);     /* ease-in for things leaving */
-
-  /* ---- Layout ---------------------------------------------------------- */
-
+  /* layout */
   --container: 72rem;
-  --container-text: 42rem; /* text-only columns, pairs with --measure */
+  --container-text: 42rem;
 }
 
-/* Deliberate reduced-motion path: kill transitions and animations for
-   users who ask for it (motion.md). */
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration-fast: 0ms;
