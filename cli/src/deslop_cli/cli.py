@@ -142,6 +142,9 @@ def command_audit(args: argparse.Namespace) -> int:
         print("The scanner uses source markers; it does not prove that tokens are applied together.")
         return 1
 
+    if not authority and detected:
+        print("\nWARNING: Choose a primary_authority in .deslop/config.json to make this audit meaningful.")
+        return 1
     print("\nNo unapproved design-system source markers detected.")
     return 0
 
