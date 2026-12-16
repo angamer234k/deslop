@@ -13,6 +13,22 @@ DeSlop is practical design guidance, a curated reference library, and future too
 - Platform guidance: [platforms/](platforms/README.md)
 - Contributions: [CONTRIBUTING.md](CONTRIBUTING.md)
 
+## Get started
+
+Point your AI agent at this repository. Copy the prompt below and send it to any agent (before or alongside your actual request):
+
+```text
+Read AGENTS.md from https://github.com/angamer234k/deslop and follow it when
+you generate HTML, CSS, JavaScript, or UI copy for me. If your context is
+tight, read guidelines/compact.md instead of the individual guideline files,
+and start from tokens/deslop-tokens.compact.css — keep its role structure,
+adjust its values to my project. Treat the guidance as defaults with reasons,
+not hard rules. My explicit requirements and any existing design system in my
+project always take precedence.
+```
+
+What the agent will do: read the entry-point guidance, apply the anti-slop defaults (color, typography, layout, copy, motion), start from the token set where you haven't made a choice, and self-review against the checklist. If your agent can't fetch URLs, paste the contents of `AGENTS.md` (or `guidelines/compact.md` for a shorter version) into the same message.
+
 ## Core principles
 1. Make deliberate decisions instead of accepting generic defaults.
 2. Respect platform-native conventions.
