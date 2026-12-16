@@ -1,33 +1,37 @@
 # AGENTS.md
 
-Guidance for AI agents generating web content (HTML, CSS, JS) and copy. Read this first; the detailed guidelines live in [`guidelines/`](guidelines/).
+Entry point for AI agents using or contributing to DeSlop. Guidelines are defaults with reasons, not hard rules.
 
-## What this is
+## First principles
+- DeSlop is guidance, not a replacement for user, product, brand, or platform requirements.
+- Make deliberate choices; do not accept generic defaults without thought. The failure mode is sameness across projects, so vary deliberately, not randomly.
+- Respect native platform conventions. Do not make Android, desktop, game, or mobile interfaces behave like websites.
+- Read [Design System Integrity](guidelines/design-integrity.md): one primary visual authority; do not combine token systems.
+- Never claim third-party material is included or licensed unless its source and terms have been reviewed.
 
-A set of **guidelines, not rules**. Each one names a common default, why that default reads as AI slop when it appears everywhere, and what to do instead. They are heuristics for avoiding a recognizable, generic look — not a style guide you must obey.
-
-## How to apply them
-
-1. **Read the relevant guideline before you generate, not after.** Pick the files matching what you're about to write: a landing page touches color, typography, layout, copy, and motion.
-2. **Follow the default unless you have a reason not to.** The guidelines describe what usually works. If the user, the brand, or the context calls for something else, do that instead — that's the point of guidelines.
-3. **Vary deliberately, not randomly.** The failure mode is sameness across projects. The fix is making a considered choice each time — not shuffling tokens for the sake of it.
-4. **Match the user's actual requirements first.** If a user asks for a purple gradient, give them a purple gradient. DeSlop applies when you're choosing on their behalf.
-5. **When you deviate meaningfully from a default, you don't need to announce it** — but be ready to explain the choice if asked.
+## How to apply DeSlop
+1. Read [principles](guidelines/principles.md) and [design-system integrity](guidelines/design-integrity.md).
+2. Identify the target platform and read its guide under [platforms/](platforms/README.md).
+3. Consult the [library](library/README.md) if a design system is selected.
+4. Read the relevant topic guides before you generate, not after: [color](guidelines/color.md), [typography](guidelines/typography.md), [layout](guidelines/layout.md), [copy](guidelines/copy.md), [motion](guidelines/motion.md). Follow a default unless there's a reason not to; when you deviate, be ready to explain the choice if asked.
+5. Implement with native platform APIs and conventions.
+6. Review against the [checklist](guidelines/checklist.md) and the user's requirements.
 
 ## Reading order
-
 - [`guidelines/compact.md`](guidelines/compact.md) — tight on context? Read this instead of the individual files.
 - [`guidelines/rules.json`](guidelines/rules.json) — machine-readable distillation for programmatic consumption (linters, codegen, rule checks); prose files remain authoritative.
-- [`guidelines/principles.md`](guidelines/principles.md) — always; the rest follows from these
-- [`guidelines/color.md`](guidelines/color.md), [`guidelines/typography.md`](guidelines/typography.md), [`guidelines/layout.md`](guidelines/layout.md) — any UI work
-- [`guidelines/copy.md`](guidelines/copy.md) — any prose: headings, body, empty states, button labels
-- [`guidelines/motion.md`](guidelines/motion.md) — any animation, transition, or hover state
-- [`guidelines/checklist.md`](guidelines/checklist.md) — quick self-review before you deliver
+- [`guidelines/principles.md`](guidelines/principles.md) — always; the rest follows from these.
 
 ## Tokens
 
-[`tokens/`](tokens/) holds a starting-point design token set (`tokens/deslop-tokens.css`, mirrored as JSON) that encodes these guidelines as concrete values. Use it as scaffolding: keep the role structure, adjust the values to the project. See [`tokens/README.md`](tokens/README.md).
+[`tokens/`](tokens/) holds a starting-point design token set (`tokens/deslop-tokens.css`, mirrored as minified CSS and JSON) that encodes these guidelines as concrete values. Use it as scaffolding: keep the role structure, adjust the values to the project. See [`tokens/README.md`](tokens/README.md).
+
+## Multi-agent collaboration
+- Work in clearly scoped files/directories; avoid concurrent edits to the same file.
+- Never invent license terms, attribution, provenance, or compatibility.
+- Keep upstream source material separate from DeSlop-authored notes and adaptations.
+- Check the project's selected visual authority before introducing any token source.
 
 ## The one-line version
 
-Make a deliberate choice for everything a template would otherwise decide for you.
+Make a deliberate choice for everything a template would otherwise decide for you — and keep it coherent.
