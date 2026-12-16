@@ -32,7 +32,7 @@ def load_entries() -> list[dict[str, str]]:
             entries.append({
                 "name": str(data["name"]),
                 "kind": kind,
-                "path": manifest.parent.relative_to(ROOT).as_posix(),
+                "path": manifest.parent.relative_to(LIBRARY).as_posix(),
                 "source_url": str(data["source_url"]),
                 "license": str(data["license"]),
                 "attribution": str(data["attribution"]),
