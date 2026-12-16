@@ -1,11 +1,5 @@
-# DeSlop tools
+# Tools
 
-Reserved for tools that inspect, validate, generate, or help improve software interfaces.
+Repository-level maintenance scripts live in [`scripts/`](../scripts/). The installable DeSlop command-line interface lives in [`cli/`](../cli/).
 
-Potential directions:
-- A scanner that identifies platform and existing design-system declarations.
-- Checks for conflicting token sources and inconsistent theme definitions.
-- Platform-aware accessibility, layout, and interaction checks.
-- A generator mapping one selected design authority into platform-native theme files.
-
-Tools should report evidence and explain findings. Automated fixes must be opt-in and reviewable; never silently replace a project's visual identity.
+The CLI currently provides project initialization, a heuristic design-system source audit, and a wrapper around the existing platform-token generator. See [the CLI guide](../cli/README.md).
