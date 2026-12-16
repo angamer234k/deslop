@@ -4,6 +4,8 @@
 
 DeSlop is practical design guidance, a curated reference library, and future tooling for AI agents and humans building software. Its principles are platform-agnostic; implementations must remain native to each platform.
 
+![deslop token palette — light and dark themes](tokens/palette.svg)
+
 ## Start here
 - AI agents: [AGENTS.md](AGENTS.md)
 - Humans: [review checklist](guidelines/checklist.md)

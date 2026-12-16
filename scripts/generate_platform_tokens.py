@@ -17,8 +17,70 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TOKENS = ROOT / "tokens" / "deslop-tokens.json"
+PALETTE_SVG = ROOT / "tokens" / "palette.svg"
 
 HEADER = "Generated from tokens/deslop-tokens.json by scripts/generate_platform_tokens.py. Do not edit by hand; regenerate instead."
+
+SWATCH_ORDER = [
+    "bg", "surface", "surface-raised", "text", "muted", "accent", "accent-hover",
+    "on-accent", "success", "warning", "danger", "border", "border-strong", "focus",
+]
+
+
+def relative_luminance(hex_color: str) -> float:
+    value = hex_color.lstrip("#")
+    channels = [int(value[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    linear = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
+    return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2]
+
+
+def readable_text(hex_color: str) -> str:
+    return "#1f2921" if relative_luminance(hex_color) > 0.4 else "#e6ebe7"
+
+
+def escape_xml(value: str) -> str:
+    return value.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def generate_palette_svg(themes: dict[str, dict]) -> str:
+    columns = 7
+    cell_w, cell_h, gap, margin, title_h = 96, 64, 12, 16, 30
+    rows_per_theme = -(-len(SWATCH_ORDER) // columns)
+    theme_h = title_h + rows_per_theme * (cell_h + gap) + gap
+    width = margin * 2 + columns * cell_w + (columns - 1) * gap
+    height = margin * 2 + len(themes) * theme_h - gap
+
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" font-family="system-ui, sans-serif">',
+        f"  <title>deslop design token palette</title>",
+    ]
+    y = margin
+    for theme_name, theme in themes.items():
+        parts.append(f'  <text x="{margin}" y="{y + 18}" font-size="15" font-weight="600" fill="#57606a">{escape_xml(pascal(theme_name))} theme</text>')
+        y += title_h
+        for index, role in enumerate(SWATCH_ORDER):
+            col, row = index % columns, index // columns
+            x = margin + col * (cell_w + gap)
+            cy = y + row * (cell_h + gap)
+            fill = theme["color"][role]
+            parts.append(
+                f'  <rect x="{x}" y="{cy}" width="{cell_w}" height="{cell_h}" rx="6" '
+                f'fill="{fill}" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>'
+            )
+            label_fill = readable_text(fill)
+            parts.append(
+                f'  <text x="{x + cell_w / 2}" y="{cy + cell_h - 24}" text-anchor="middle" '
+                f'font-size="11" fill="{label_fill}">{escape_xml(role)}</text>'
+            )
+            parts.append(
+                f'  <text x="{x + cell_w / 2}" y="{cy + cell_h - 10}" text-anchor="middle" '
+                f'font-family="ui-monospace, monospace" font-size="10" fill="{label_fill}">{fill}</text>'
+            )
+        y += rows_per_theme * (cell_h + gap) + gap
+    parts.append("</svg>")
+    return "\n".join(parts) + "\n"
 
 
 def snake(name: str) -> str:
@@ -160,6 +222,7 @@ def main() -> None:
         ROOT / "platforms" / "kotlin" / "jetpack-compose" / "DeslopTokens.kt": generate_kotlin(shared, themes),
         ROOT / "platforms" / "lua" / "deslop_tokens.lua": generate_lua(shared, themes),
         ROOT / "platforms" / "python" / "deslop_tokens.py": generate_python(shared, themes),
+        PALETTE_SVG: generate_palette_svg(themes),
     }
     for path, content in outputs.items():
         path.write_text(content, encoding="utf-8")

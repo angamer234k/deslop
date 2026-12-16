@@ -1,6 +1,10 @@
 # Design tokens
 
+![deslop token palette — light and dark themes](palette.svg)
+
 A starting-point token set that encodes the defaults from [`guidelines/`](../guidelines/): role-based color, a real type scale, one spacing system, one depth model, and purposeful motion. **Keep the role structure; adjust the values to each project.** Shipping these values unmodified into every project would just recreate slop with a different palette.
+
+The palette above is generated from [`deslop-tokens.json`](deslop-tokens.json) by `scripts/generate_platform_tokens.py`, so it always matches the tokens.
 
 ## Files
 
