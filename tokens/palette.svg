@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="408" viewBox="0 0 776 408" font-family="system-ui, sans-serif">
+  <title>deslop design token palette</title>
+  <text x="16" y="34" font-size="15" font-weight="600" fill="#57606a">Light theme</text>
+  <rect x="16" y="46" width="96" height="64" rx="6" fill="#faf8f5" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="64.0" y="86" text-anchor="middle" font-size="11" fill="#1f2921">bg</text>
+  <text x="64.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#faf8f5</text>
+  <rect x="124" y="46" width="96" height="64" rx="6" fill="#ffffff" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="172.0" y="86" text-anchor="middle" font-size="11" fill="#1f2921">surface</text>
+  <text x="172.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#ffffff</text>
+  <rect x="232" y="46" width="96" height="64" rx="6" fill="#f1eee9" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="280.0" y="86" text-anchor="middle" font-size="11" fill="#1f2921">surface-raised</text>
+  <text x="280.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#f1eee9</text>
+  <rect x="340" y="46" width="96" height="64" rx="6" fill="#1f2921" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="388.0" y="86" text-anchor="middle" font-size="11" fill="#e6ebe7">text</text>
+  <text x="388.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#1f2921</text>
+  <rect x="448" y="46" width="96" height="64" rx="6" fill="#5c6660" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="496.0" y="86" text-anchor="middle" font-size="11" fill="#e6ebe7">muted</text>
+  <text x="496.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#5c6660</text>
+  <rect x="556" y="46" width="96" height="64" rx="6" fill="#2f6b3f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="604.0" y="86" text-anchor="middle" font-size="11" fill="#e6ebe7">accent</text>
+  <text x="604.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#2f6b3f</text>
+  <rect x="664" y="46" width="96" height="64" rx="6" fill="#285a36" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="712.0" y="86" text-anchor="middle" font-size="11" fill="#e6ebe7">accent-hover</text>
+  <text x="712.0" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#285a36</text>
+  <rect x="16" y="122" width="96" height="64" rx="6" fill="#ffffff" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="64.0" y="162" text-anchor="middle" font-size="11" fill="#1f2921">on-accent</text>
+  <text x="64.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#ffffff</text>
+  <rect x="124" y="122" width="96" height="64" rx="6" fill="#2f6b3f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="172.0" y="162" text-anchor="middle" font-size="11" fill="#e6ebe7">success</text>
+  <text x="172.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#2f6b3f</text>
+  <rect x="232" y="122" width="96" height="64" rx="6" fill="#9a6b1f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="280.0" y="162" text-anchor="middle" font-size="11" fill="#e6ebe7">warning</text>
+  <text x="280.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#9a6b1f</text>
+  <rect x="340" y="122" width="96" height="64" rx="6" fill="#a13333" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="388.0" y="162" text-anchor="middle" font-size="11" fill="#e6ebe7">danger</text>
+  <text x="388.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#a13333</text>
+  <rect x="448" y="122" width="96" height="64" rx="6" fill="#e3ded6" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="496.0" y="162" text-anchor="middle" font-size="11" fill="#1f2921">border</text>
+  <text x="496.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#e3ded6</text>
+  <rect x="556" y="122" width="96" height="64" rx="6" fill="#c9c2b6" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="604.0" y="162" text-anchor="middle" font-size="11" fill="#1f2921">border-strong</text>
+  <text x="604.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#c9c2b6</text>
+  <rect x="664" y="122" width="96" height="64" rx="6" fill="#2f6b3f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="712.0" y="162" text-anchor="middle" font-size="11" fill="#e6ebe7">focus</text>
+  <text x="712.0" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#2f6b3f</text>
+  <text x="16" y="228" font-size="15" font-weight="600" fill="#57606a">Dark theme</text>
+  <rect x="16" y="240" width="96" height="64" rx="6" fill="#151a16" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="64.0" y="280" text-anchor="middle" font-size="11" fill="#e6ebe7">bg</text>
+  <text x="64.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#151a16</text>
+  <rect x="124" y="240" width="96" height="64" rx="6" fill="#1c221d" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="172.0" y="280" text-anchor="middle" font-size="11" fill="#e6ebe7">surface</text>
+  <text x="172.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#1c221d</text>
+  <rect x="232" y="240" width="96" height="64" rx="6" fill="#252c26" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="280.0" y="280" text-anchor="middle" font-size="11" fill="#e6ebe7">surface-raised</text>
+  <text x="280.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#252c26</text>
+  <rect x="340" y="240" width="96" height="64" rx="6" fill="#e6ebe7" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="388.0" y="280" text-anchor="middle" font-size="11" fill="#1f2921">text</text>
+  <text x="388.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#e6ebe7</text>
+  <rect x="448" y="240" width="96" height="64" rx="6" fill="#a2b0a5" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="496.0" y="280" text-anchor="middle" font-size="11" fill="#1f2921">muted</text>
+  <text x="496.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#a2b0a5</text>
+  <rect x="556" y="240" width="96" height="64" rx="6" fill="#6fb97f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="604.0" y="280" text-anchor="middle" font-size="11" fill="#e6ebe7">accent</text>
+  <text x="604.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#6fb97f</text>
+  <rect x="664" y="240" width="96" height="64" rx="6" fill="#85c794" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="712.0" y="280" text-anchor="middle" font-size="11" fill="#1f2921">accent-hover</text>
+  <text x="712.0" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#85c794</text>
+  <rect x="16" y="316" width="96" height="64" rx="6" fill="#13271a" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="64.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">on-accent</text>
+  <text x="64.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#13271a</text>
+  <rect x="124" y="316" width="96" height="64" rx="6" fill="#6fb97f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="172.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">success</text>
+  <text x="172.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#6fb97f</text>
+  <rect x="232" y="316" width="96" height="64" rx="6" fill="#d9a84e" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="280.0" y="356" text-anchor="middle" font-size="11" fill="#1f2921">warning</text>
+  <text x="280.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#1f2921">#d9a84e</text>
+  <rect x="340" y="316" width="96" height="64" rx="6" fill="#e08181" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="388.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">danger</text>
+  <text x="388.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#e08181</text>
+  <rect x="448" y="316" width="96" height="64" rx="6" fill="#303831" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="496.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">border</text>
+  <text x="496.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#303831</text>
+  <rect x="556" y="316" width="96" height="64" rx="6" fill="#454f47" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="604.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">border-strong</text>
+  <text x="604.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#454f47</text>
+  <rect x="664" y="316" width="96" height="64" rx="6" fill="#6fb97f" stroke="rgba(0,0,0,0.18)" stroke-width="1"/>
+  <text x="712.0" y="356" text-anchor="middle" font-size="11" fill="#e6ebe7">focus</text>
+  <text x="712.0" y="370" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#e6ebe7">#6fb97f</text>
+</svg>

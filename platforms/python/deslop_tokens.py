@@ -1,0 +1,80 @@
+"""Generated from tokens/deslop-tokens.json by scripts/generate_platform_tokens.py. Do not edit by hand; regenerate instead."""
+
+# One primary visual authority per project:
+# see guidelines/design-integrity.md before adopting this starting point.
+
+SHARED = {
+    "font_body": "\"Source Sans 3\", \"Segoe UI\", system-ui, sans-serif",
+    "font_display": "\"Fraunces\", Georgia, serif",
+    "text_xs": "0.8125rem",
+    "text_sm": "0.875rem",
+    "text_base": "1rem",
+    "text_lg": "1.25rem",
+    "text_xl": "1.75rem",
+    "text_2xl": "2.5rem",
+    "text_3xl": "3.5rem",
+    "leading_tight": "1.1",
+    "leading_snug": "1.3",
+    "leading_body": "1.6",
+    "tracking_tight": "-0.02em",
+    "tracking_normal": "0",
+    "tracking_wide": "0.06em",
+    "measure": "65ch",
+    "space_1": "0.25rem",
+    "space_2": "0.5rem",
+    "space_3": "0.75rem",
+    "space_4": "1rem",
+    "space_5": "1.5rem",
+    "space_6": "2rem",
+    "space_7": "3rem",
+    "space_8": "4rem",
+    "space_9": "6rem",
+    "radius_sm": "0.25rem",
+    "radius_md": "0.5rem",
+    "radius_lg": "0.75rem",
+    "motion_duration_fast": "150ms",
+    "motion_duration_base": "250ms",
+    "motion_duration_slow": "400ms",
+    "layout_container": "72rem",
+    "layout_container_text": "42rem",
+    "ease_entry": "cubic-bezier(0, 0, 0.2, 1)",
+    "ease_exit": "cubic-bezier(0.4, 0, 1, 1)",
+}
+
+LIGHT = {
+    "color_bg": "#faf8f5",
+    "color_surface": "#ffffff",
+    "color_surface_raised": "#f1eee9",
+    "color_text": "#1f2921",
+    "color_muted": "#5c6660",
+    "color_accent": "#2f6b3f",
+    "color_accent_hover": "#285a36",
+    "color_on_accent": "#ffffff",
+    "color_success": "#2f6b3f",
+    "color_warning": "#9a6b1f",
+    "color_danger": "#a13333",
+    "color_border": "#e3ded6",
+    "color_border_strong": "#c9c2b6",
+    "color_focus": "#2f6b3f",
+    "shadow_raised": "0 1px 2px rgb(31 41 33 / 0.08), 0 4px 12px rgb(31 41 33 / 0.08)",
+}
+
+DARK = {
+    "color_bg": "#151a16",
+    "color_surface": "#1c221d",
+    "color_surface_raised": "#252c26",
+    "color_text": "#e6ebe7",
+    "color_muted": "#a2b0a5",
+    "color_accent": "#6fb97f",
+    "color_accent_hover": "#85c794",
+    "color_on_accent": "#13271a",
+    "color_success": "#6fb97f",
+    "color_warning": "#d9a84e",
+    "color_danger": "#e08181",
+    "color_border": "#303831",
+    "color_border_strong": "#454f47",
+    "color_focus": "#6fb97f",
+    "shadow_raised": "0 1px 2px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.4)",
+}
+
+DEFAULT_THEME = "light"

@@ -1,81 +1,110 @@
 {
-  "$description": "deslop design tokens. A starting point, not a theme to ship unmodified: keep the role structure, adjust values to the project. Mirrors tokens/deslop-tokens.css.",
-  "$version": "0.1.0",
-  "color": {
-    "bg": "#faf8f5",
-    "surface": "#ffffff",
-    "surface-raised": "#f1eee9",
-    "text": "#1f2921",
-    "muted": "#5c6660",
-    "accent": "#2f6b3f",
-    "accent-hover": "#285a36",
-    "on-accent": "#ffffff",
-    "success": "#2f6b3f",
-    "warning": "#9a6b1f",
-    "danger": "#a13333",
-    "border": "#e3ded6",
-    "border-strong": "#c9c2b6",
-    "focus": "#2f6b3f"
-  },
-  "font": {
-    "body": "\"Source Sans 3\", \"Segoe UI\", system-ui, sans-serif",
-    "display": "\"Fraunces\", Georgia, serif"
-  },
-  "text": {
-    "xs": "0.8125rem",
-    "sm": "0.875rem",
-    "base": "1rem",
-    "lg": "1.25rem",
-    "xl": "1.75rem",
-    "2xl": "2.5rem",
-    "3xl": "3.5rem"
-  },
-  "leading": {
-    "tight": "1.1",
-    "snug": "1.3",
-    "body": "1.6"
-  },
-  "tracking": {
-    "tight": "-0.02em",
-    "normal": "0",
-    "wide": "0.06em"
-  },
-  "measure": "65ch",
-  "space": {
-    "1": "0.25rem",
-    "2": "0.5rem",
-    "3": "0.75rem",
-    "4": "1rem",
-    "5": "1.5rem",
-    "6": "2rem",
-    "7": "3rem",
-    "8": "4rem",
-    "9": "6rem"
-  },
-  "radius": {
-    "sm": "0.25rem",
-    "md": "0.5rem",
-    "lg": "0.75rem"
-  },
-  "shadow": {
-    "raised": "0 1px 2px rgb(31 41 33 / 0.08), 0 4px 12px rgb(31 41 33 / 0.08)"
-  },
-  "motion": {
-    "duration": {
-      "fast": "150ms",
-      "base": "250ms",
-      "slow": "400ms"
+  "$version": "0.2.0",
+  "$description": "deslop design tokens. A starting point, not a theme to ship unmodified: keep the role structure, adjust values to the project. Mirrors tokens/deslop-tokens.css. Shared groups apply to every theme; themes.light and themes.dark each carry the full color role set (same roles, independently derived values — see guidelines/color.md dark zones).",
+  "$version_note": "0.2.0 restructures color and shadow under themes; earlier flat layouts are superseded.",
+  "default_theme": "light",
+  "shared": {
+    "font": {
+      "body": "\"Source Sans 3\", \"Segoe UI\", system-ui, sans-serif",
+      "display": "\"Fraunces\", Georgia, serif"
     },
-    "easing": {
-      "entry": "cubic-bezier(0, 0, 0.2, 1)",
-      "exit": "cubic-bezier(0.4, 0, 1, 1)"
+    "text": {
+      "xs": "0.8125rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.25rem",
+      "xl": "1.75rem",
+      "2xl": "2.5rem",
+      "3xl": "3.5rem"
     },
-    "reduced-motion": {
-      "durations-zeroed": true
+    "leading": {
+      "tight": "1.1",
+      "snug": "1.3",
+      "body": "1.6"
+    },
+    "tracking": {
+      "tight": "-0.02em",
+      "normal": "0",
+      "wide": "0.06em"
+    },
+    "measure": "65ch",
+    "space": {
+      "1": "0.25rem",
+      "2": "0.5rem",
+      "3": "0.75rem",
+      "4": "1rem",
+      "5": "1.5rem",
+      "6": "2rem",
+      "7": "3rem",
+      "8": "4rem",
+      "9": "6rem"
+    },
+    "radius": {
+      "sm": "0.25rem",
+      "md": "0.5rem",
+      "lg": "0.75rem"
+    },
+    "motion": {
+      "duration": {
+        "fast": "150ms",
+        "base": "250ms",
+        "slow": "400ms"
+      },
+      "easing": {
+        "entry": "cubic-bezier(0, 0, 0.2, 1)",
+        "exit": "cubic-bezier(0.4, 0, 1, 1)"
+      },
+      "reduced-motion": {
+        "durations-zeroed": true
+      }
+    },
+    "layout": {
+      "container": "72rem",
+      "container-text": "42rem"
     }
   },
-  "layout": {
-    "container": "72rem",
-    "container-text": "42rem"
+  "themes": {
+    "light": {
+      "color": {
+        "bg": "#faf8f5",
+        "surface": "#ffffff",
+        "surface-raised": "#f1eee9",
+        "text": "#1f2921",
+        "muted": "#5c6660",
+        "accent": "#2f6b3f",
+        "accent-hover": "#285a36",
+        "on-accent": "#ffffff",
+        "success": "#2f6b3f",
+        "warning": "#9a6b1f",
+        "danger": "#a13333",
+        "border": "#e3ded6",
+        "border-strong": "#c9c2b6",
+        "focus": "#2f6b3f"
+      },
+      "shadow": {
+        "raised": "0 1px 2px rgb(31 41 33 / 0.08), 0 4px 12px rgb(31 41 33 / 0.08)"
+      }
+    },
+    "dark": {
+      "color": {
+        "bg": "#151a16",
+        "surface": "#1c221d",
+        "surface-raised": "#252c26",
+        "text": "#e6ebe7",
+        "muted": "#a2b0a5",
+        "accent": "#6fb97f",
+        "accent-hover": "#85c794",
+        "on-accent": "#13271a",
+        "success": "#6fb97f",
+        "warning": "#d9a84e",
+        "danger": "#e08181",
+        "border": "#303831",
+        "border-strong": "#454f47",
+        "focus": "#6fb97f"
+      },
+      "shadow": {
+        "raised": "0 1px 2px rgb(0 0 0 / 0.4), 0 4px 12px rgb(0 0 0 / 0.4)"
+      }
+    }
   }
 }

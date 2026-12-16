@@ -1,0 +1,13 @@
+{
+  "name": "Open Props",
+  "kind": "tokens",
+  "source_url": "https://open-props.style",
+  "repository_url": "https://github.com/argyleink/open-props",
+  "license": "MIT",
+  "license_url": "https://github.com/argyleink/open-props/blob/main/LICENSE",
+  "attribution": "Copyright (c) 2021 Adam Argyle. MIT license; keep the copyright and license notice when redistributing.",
+  "redistribution": "not-included",
+  "status": "reviewed",
+  "retrieved": "2026-12-16",
+  "notes": "Framework-agnostic CSS custom properties (color ramps, easings, sizes, shadows, animations, gradients) shippable per-category. Reviewed via the repository LICENSE (MIT, Adam Argyle). No files copied; reference only."
+}
